@@ -1,0 +1,577 @@
+{
+  "checked": "2026-12-16",
+  "fx": 33.21,
+  "fxSource": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
+  "amsSource": "https://store.bblcdn.com/s3/default/02bc9c24b207476a9608a314b8039509/AMS_2_Pro-EN.pdf#page=1",
+  "shipping": {
+    "nex": [
+      "次元線",
+      "https://nexline.cc/faq",
+      "超取 NT$38，折扣後滿 NT$1,000 免運。",
+      38,
+      1000
+    ],
+    "qts": [
+      "品測科技",
+      "https://shop.qts.tw/about/terms",
+      "超取限 4 卷，NT$65。5 卷起以宅配 NT$120 估算。指定分類滿 NT$8,000 的免運優惠依結帳確認。",
+      65,
+      8000,
+      4,
+      120
+    ],
+    "asia": [
+      "拓竹亞洲官網",
+      "https://asia.store.bambulab.com/policies/shipping-policy",
+      "折後商品未滿 US$49 加 US$5，超過 US$49 免運。尚未含進口稅、刷卡費或限量贈品。",
+      5,
+      49
+    ],
+    "wan": [
+      "萬彩",
+      "https://wancai-3d.com/products/pla_plus",
+      "郵寄滿 NT$2,000 免運。超取滿 NT$1,250 免運，但需另確認重量限制，試算採郵寄。",
+      null,
+      2000
+    ],
+    "kiden": [
+      "起點設計",
+      "https://shop.kidendesign.com/products/polymaker-polyterra-pla",
+      "運費依結帳，請填入本單配送費。",
+      null,
+      null
+    ],
+    "mart": [
+      "三帝瑪",
+      "https://3dmart.com.tw/en/policies/shipping-policy",
+      "滿 NT$4,000 免運，未達門檻依結帳。",
+      null,
+      4000
+    ],
+    "sun": [
+      "台灣蝦皮",
+      "https://shopee.tw/%E4%B8%89%E7%B6%A0-SUNLU-PLA-2.0-3D%E5%8D%B0%E8%A1%A8%E6%A9%9F-1KG-1.75mm-%E6%8B%93%E7%AB%B9-Lambu-Lab-A1-X1C-H2D-i.2166497.41779131801",
+      "歷史索引價，運費和可選規格需重新確認。",
+      null,
+      null
+    ],
+    "jayo": [
+      "JAYO 歐洲倉",
+      "https://store.jayo3d.com/collections/pla-plus/products/jayo-pla-1-1kg-3d-printer-filament-cardboard-spool-pla-plus",
+      "海外 5 卷套裝，非寄台報價。",
+      null,
+      null
+    ],
+    "sunus": [
+      "SUNLU 海外倉",
+      "https://store.sunlu.com/products/moq-6kg-pla-2-0-upgraded-pla-pla-plus-3d-printer-filament-1kg?variant=49302308782362",
+      "海外站顯示的單卷價，尚未核實寄台。",
+      null,
+      null
+    ]
+  },
+  "products": {
+    "basic": {
+      "brand": "Bambu Lab",
+      "model": "PLA Basic",
+      "type": "標準",
+      "ams": "原廠支援",
+      "reason": "原廠列明適用全系列 AMS。補充包須先裝上相容料盤。",
+      "level": "同條件試印",
+      "review": "Layer Lines 用 Prusa MK4S、0.2 mm 層高比較八款線材。Basic 在 40 mm 橋接表現接近前段，表面略帶緞光。此試驗未測 AMS。",
+      "refs": [
+        [
+          "八款試印",
+          "https://layerlines.egazer.com/eight-pla-brands-tested/"
+        ],
+        [
+          "原廠規格",
+          "https://asia.store.bambulab.com/products/pla-basic-filament"
+        ]
+      ]
+    },
+    "matte": {
+      "brand": "Bambu Lab",
+      "model": "PLA Matte",
+      "type": "霧面",
+      "ams": "原廠支援",
+      "reason": "原廠列明適用全系列 AMS。補充包須先裝上相容料盤。",
+      "level": "原廠說明",
+      "review": "主打低反光表面，適合展示模型。象牙白和 Basic 玉石白是不同色號，補件建議沿用原系列。",
+      "refs": [
+        [
+          "原廠規格",
+          "https://asia.store.bambulab.com/products/pla-matte"
+        ]
+      ]
+    },
+    "nex": {
+      "brand": "NEXLINE 次元線",
+      "model": "PLA",
+      "type": "標準",
+      "ams": "待核對",
+      "reason": "商品頁提供 Generic PLA 設定，未列線盤外徑及寬度。",
+      "level": "廠商說明",
+      "review": "白色有報價。未找到可核對同款的獨立試印。建議先試單卷，觀察接縫、拉絲與接近空盤時的回捲。",
+      "refs": [
+        [
+          "列印建議",
+          "https://nexline.cc/product?slug=pla"
+        ]
+      ]
+    },
+    "wan": {
+      "brand": "萬彩",
+      "model": "PLA+ 半啞光",
+      "type": "增韌 / PLA+",
+      "ams": "原盤超規",
+      "reason": "標示約 Ø210 × 65 mm，盤徑超出上限。依批次有紙盤或塑膠盤，先量實物。",
+      "level": "廠商說明",
+      "review": "廠商建議頻繁換色時優先選半啞光。材料適合多色用途，但尚無同款 AMS 2 Pro 獨立試印。超規盤建議外掛或換盤。",
+      "refs": [
+        [
+          "商品尺寸及建議",
+          "https://wancai-3d.com/products/pla_plus"
+        ]
+      ]
+    },
+    "sun": {
+      "brand": "SUNLU 三綠",
+      "model": "PLA+ 2.0",
+      "type": "增韌 / PLA+",
+      "ams": "需試盤",
+      "reason": "一般 AMS 有整卷使用回報，快用完時曾跳離滾輪。未確認同批盤適配 2 Pro。",
+      "level": "同條件試印＋心得",
+      "review": "MK4S 同參數試印中，40 mm 橋接出現下垂，直射光下表面偏亮。可先測橋接與近空盤退料。",
+      "refs": [
+        [
+          "八款試印",
+          "https://layerlines.egazer.com/eight-pla-brands-tested/"
+        ],
+        [
+          "整卷使用心得",
+          "https://www.reddit.com/r/BambuLab/comments/1diakcd/sunlu_pla_20/"
+        ]
+      ]
+    },
+    "jayo": {
+      "brand": "JAYO",
+      "model": "PLA+ 1.1 kg",
+      "type": "增韌 / PLA+",
+      "ams": "需試盤",
+      "reason": "店內有鬆動案例。不同盤型不可混用結論，1.1 kg 卷應另核對直徑、寬度及回捲。",
+      "level": "使用者心得",
+      "review": "有人重繞後起初印得順利，後來在 AMS 內斷料。該卷已換盤，難以推論原盤或整批品質。",
+      "refs": [
+        [
+          "重繞案例",
+          "https://www.reddit.com/r/3Dprinting/comments/1jkg801/"
+        ],
+        [
+          "商品與買家回饋",
+          "https://store.jayo3d.com/collections/pla-plus/products/jayo-pla-1-1kg-3d-printer-filament-cardboard-spool-pla-plus"
+        ]
+      ]
+    },
+    "poly": {
+      "brand": "Polymaker",
+      "model": "Panchroma Matte PLA",
+      "type": "霧面",
+      "ams": "新版支援",
+      "reason": "原廠說明新版硬化盤邊可用 AMS。規格 Ø200 ± 1 × 65.6 ± 2 mm，落在 2 Pro 範圍，仍需核對舊紙盤。",
+      "level": "評測彙整",
+      "review": "舊款 PolyTerra 在 MK4S 試印時層紋較不顯眼。Panchroma Matte 的使用者彙整提及小零件較脆，適合展示件，卡榫要另測。",
+      "refs": [
+        [
+          "原廠 AMS 問答",
+          "https://shop.polymaker.com/products/matte-pla"
+        ],
+        [
+          "線盤尺寸",
+          "https://3dmart.com.tw/products/polymaker-panchroma-matte-pla-filament"
+        ],
+        [
+          "評測彙整",
+          "https://jensolnar.com/reviews/polymaker-panchroma-matte-pla-review/"
+        ],
+        [
+          "舊款試印",
+          "https://layerlines.egazer.com/eight-pla-brands-tested/"
+        ]
+      ]
+    },
+    "esb": {
+      "brand": "eSUN 易生",
+      "model": "PLA Basic",
+      "type": "標準",
+      "ams": "需試盤",
+      "reason": "有 AMS 2 Pro 使用者回報 eSUN 紙盤跳動，未指明配方。請先核對盤型與邊緣狀況。",
+      "level": "品牌紙盤心得",
+      "review": "查到品牌紙盤的個案，沒有同款 2 Pro 換色實測。不同配方的強度與橋接成績需分開看。",
+      "refs": [
+        [
+          "2 Pro 紙盤案例",
+          "https://forum.bambulab.com/t/spool-rubbing-on-ams/147690"
+        ],
+        [
+          "商品規格",
+          "https://shop.qts.tw/products/esun-pla-basic-filament"
+        ]
+      ]
+    },
+    "esp": {
+      "brand": "eSUN 易生",
+      "model": "PLA+",
+      "type": "增韌 / PLA+",
+      "ams": "需試盤",
+      "reason": "有 AMS 2 Pro 使用者回報 eSUN 紙盤跳動，未指明配方。請先核對盤型與邊緣狀況。",
+      "level": "同條件試印＋心得",
+      "review": "MK4S 八款試印中，PLA+ 的 40 mm 橋接可見下垂，表面較亮。先試跨距，再調橋接速度及冷卻。",
+      "refs": [
+        [
+          "2 Pro 紙盤案例",
+          "https://forum.bambulab.com/t/spool-rubbing-on-ams/147690"
+        ],
+        [
+          "八款試印",
+          "https://layerlines.egazer.com/eight-pla-brands-tested/"
+        ],
+        [
+          "商品規格",
+          "https://shop.qts.tw/zh-hant/products/esun-pla-filament"
+        ]
+      ]
+    },
+    "esm": {
+      "brand": "eSUN 易生",
+      "model": "PLA Matte",
+      "type": "霧面",
+      "ams": "需試盤",
+      "reason": "有 AMS 2 Pro 使用者回報 eSUN 紙盤跳動，未指明配方。請先核對盤型與邊緣狀況。",
+      "level": "品牌紙盤心得",
+      "review": "查到品牌紙盤的個案，沒有同款 2 Pro 換色實測。不同配方的強度與橋接成績需分開看。",
+      "refs": [
+        [
+          "2 Pro 紙盤案例",
+          "https://forum.bambulab.com/t/spool-rubbing-on-ams/147690"
+        ],
+        [
+          "商品規格",
+          "https://shop.qts.tw/zh-hant/products/esun-pla-matte-filament"
+        ]
+      ]
+    },
+    "qts": {
+      "brand": "QTS 品測",
+      "model": "標準 PLA",
+      "type": "標準",
+      "ams": "待核對",
+      "reason": "1 kg 標準線軸。尚未查到盤徑、寬度或同款 2 Pro 退料實測。",
+      "level": "廠商說明",
+      "review": "廠商列出噴頭 200～220 °C，尚缺可比的獨立試印。先測薄壁、橋接與連續退料，再決定是否大量購入。",
+      "refs": [
+        [
+          "商品與參數",
+          "https://shop.qts.tw/zh-hant/products/qts-pla-175mm-3d-printing-filament"
+        ]
+      ]
+    }
+  },
+  "offers": [
+    {
+      "id": "basic-asia-0",
+      "prod": "basic",
+      "via": "asia",
+      "price": 15.99,
+      "url": "https://asia.store.bambulab.com/products/pla-basic-filament",
+      "note": "10100 玉石白、10101 黑色。單一規格估算，未計跨品混搭。",
+      "pack": "補充包",
+      "kg": 1,
+      "currency": "USD",
+      "tiers": [
+        [
+          2,
+          13.59
+        ],
+        [
+          4,
+          11.99
+        ],
+        [
+          6,
+          10.39
+        ],
+        [
+          10,
+          8.79
+        ]
+      ]
+    },
+    {
+      "id": "basic-qts-1",
+      "prod": "basic",
+      "via": "qts",
+      "price": 380,
+      "url": "https://shop.qts.tw/products/bambu-lab-pla-basic",
+      "note": "10100 玉石白、10101 黑色。通路價區間兩端按既有包裝對照，請確認顏色交期。",
+      "pack": "補充包",
+      "kg": 1,
+      "currency": "TWD",
+      "source": "https://shop.qts.tw/categories/bambu-lab-原廠線材"
+    },
+    {
+      "id": "basic-asia-2",
+      "prod": "basic",
+      "via": "asia",
+      "price": 18.99,
+      "url": "https://asia.store.bambulab.com/products/pla-basic-filament",
+      "note": "10100 玉石白、10101 黑色。單一規格估算，未計跨品混搭。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "USD",
+      "tiers": [
+        [
+          2,
+          16.14
+        ],
+        [
+          4,
+          14.24
+        ],
+        [
+          6,
+          12.34
+        ],
+        [
+          10,
+          10.44
+        ]
+      ]
+    },
+    {
+      "id": "basic-qts-3",
+      "prod": "basic",
+      "via": "qts",
+      "price": 450,
+      "url": "https://shop.qts.tw/products/bambu-lab-pla-basic",
+      "note": "10100 玉石白、10101 黑色。通路價區間兩端按既有包裝對照，請確認顏色交期。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD",
+      "source": "https://shop.qts.tw/categories/bambu-lab-原廠線材"
+    },
+    {
+      "id": "matte-asia-4",
+      "prod": "matte",
+      "via": "asia",
+      "price": 15.99,
+      "url": "https://asia.store.bambulab.com/products/pla-matte",
+      "note": "11100 象牙白、11101 炭黑。單一規格估算，未計跨品混搭。",
+      "pack": "補充包",
+      "kg": 1,
+      "currency": "USD",
+      "tiers": [
+        [
+          2,
+          13.59
+        ],
+        [
+          4,
+          11.99
+        ],
+        [
+          6,
+          10.39
+        ],
+        [
+          10,
+          8.79
+        ]
+      ]
+    },
+    {
+      "id": "matte-qts-5",
+      "prod": "matte",
+      "via": "qts",
+      "price": 400,
+      "url": "https://shop.qts.tw/products/bambu-lab-pla-matte",
+      "note": "11100 象牙白、11101 炭黑。通路價區間兩端按既有包裝對照，請確認顏色交期。",
+      "pack": "補充包",
+      "kg": 1,
+      "currency": "TWD",
+      "source": "https://shop.qts.tw/categories/bambu-lab-原廠線材"
+    },
+    {
+      "id": "matte-asia-6",
+      "prod": "matte",
+      "via": "asia",
+      "price": 18.99,
+      "url": "https://asia.store.bambulab.com/products/pla-matte",
+      "note": "11100 象牙白、11101 炭黑。單一規格估算，未計跨品混搭。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "USD",
+      "tiers": [
+        [
+          2,
+          16.14
+        ],
+        [
+          4,
+          14.24
+        ],
+        [
+          6,
+          12.34
+        ],
+        [
+          10,
+          10.44
+        ]
+      ]
+    },
+    {
+      "id": "matte-qts-7",
+      "prod": "matte",
+      "via": "qts",
+      "price": 450,
+      "url": "https://shop.qts.tw/products/bambu-lab-pla-matte",
+      "note": "11100 象牙白、11101 炭黑。通路價區間兩端按既有包裝對照，請確認顏色交期。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD",
+      "source": "https://shop.qts.tw/categories/bambu-lab-原廠線材"
+    },
+    {
+      "id": "nex-nex-8",
+      "prod": "nex",
+      "via": "nex",
+      "price": 279,
+      "url": "https://nexline.cc/product?slug=pla",
+      "note": "白色，商品頁查核時可選購。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD"
+    },
+    {
+      "id": "wan-wan-9",
+      "prod": "wan",
+      "via": "wan",
+      "price": 300,
+      "url": "https://wancai-3d.com/products/pla_plus",
+      "note": "半啞光黑、白。NT$250 為其他色別的低溫亮面價。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD"
+    },
+    {
+      "id": "sun-sun-10",
+      "prod": "sun",
+      "via": "sun",
+      "price": 360,
+      "url": "https://shopee.tw/%E4%B8%89%E7%B6%A0-SUNLU-PLA-2.0-3D%E5%8D%B0%E8%A1%A8%E6%A9%9F-1KG-1.75mm-%E6%8B%93%E7%AB%B9-Lambu-Lab-A1-X1C-H2D-i.2166497.41779131801",
+      "note": "約三個月前的搜尋快照，兩件起曾為 NT$330。無法確認現貨。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD",
+      "ref": true,
+      "tiers": [
+        [
+          2,
+          330
+        ]
+      ]
+    },
+    {
+      "id": "sun-sunus-11",
+      "prod": "sun",
+      "via": "sunus",
+      "price": 15.99,
+      "url": "https://store.sunlu.com/products/moq-6kg-pla-2-0-upgraded-pla-pla-plus-3d-printer-filament-1kg?variant=49302308782362",
+      "note": "海外倉單卷參考，未套組合優惠。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "USD",
+      "ref": true
+    },
+    {
+      "id": "jayo-jayo-12",
+      "prod": "jayo",
+      "via": "jayo",
+      "price": 75.75,
+      "url": "https://store.jayo3d.com/collections/pla-plus/products/jayo-pla-1-1kg-3d-printer-filament-cardboard-spool-pla-plus",
+      "note": "歐洲倉黑 2 白 3，塑膠盤。固定 5 卷，共 5.5 kg。",
+      "pack": "含盤",
+      "kg": 1.1,
+      "currency": "USD",
+      "bundle": 5,
+      "ref": true
+    },
+    {
+      "id": "poly-mart-13",
+      "prod": "poly",
+      "via": "mart",
+      "price": 380,
+      "url": "https://3dmart.com.tw/products/polymaker-panchroma-matte-pla-filament",
+      "note": "系列標價，需先核對所選色是否可訂。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD"
+    },
+    {
+      "id": "poly-kiden-14",
+      "prod": "poly",
+      "via": "kiden",
+      "price": 380,
+      "url": "https://shop.kidendesign.com/products/polymaker-polyterra-pla",
+      "note": "原 PolyTerra 系列，結帳前核對新舊盤。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD"
+    },
+    {
+      "id": "esb-qts-15",
+      "prod": "esb",
+      "via": "qts",
+      "price": 280,
+      "url": "https://shop.qts.tw/products/esun-pla-basic-filament",
+      "note": "台灣通路系列價，個別顏色庫存依商品選項。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD"
+    },
+    {
+      "id": "esp-qts-16",
+      "prod": "esp",
+      "via": "qts",
+      "price": 405,
+      "url": "https://shop.qts.tw/zh-hant/products/esun-pla-filament",
+      "note": "台灣通路系列價，個別顏色庫存依商品選項。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD"
+    },
+    {
+      "id": "esm-qts-17",
+      "prod": "esm",
+      "via": "qts",
+      "price": 400,
+      "url": "https://shop.qts.tw/zh-hant/products/esun-pla-matte-filament",
+      "note": "台灣通路系列價，個別顏色庫存依商品選項。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD"
+    },
+    {
+      "id": "qts-qts-18",
+      "prod": "qts",
+      "via": "qts",
+      "price": 399,
+      "url": "https://shop.qts.tw/zh-hant/products/qts-pla-175mm-3d-printing-filament",
+      "note": "標準 PLA，非 HS 高速版。缺貨時有預購交期。",
+      "pack": "含盤",
+      "kg": 1,
+      "currency": "TWD"
+    }
+  ]
+}

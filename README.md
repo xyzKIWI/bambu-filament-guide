@@ -11,3 +11,10 @@
 ```
 
 H 表示已在手，P 表示已購且到貨待確認。
+
+## 原廠與副廠比價
+
+- [含運試算](https://xyzkiwi.github.io/bambu-filament-guide/#deals) 按同一通路、同一款式與包裝計算，海外參考價、原盤超規及運費不明另列。輸入的試算參數只留在目前頁面。
+- [評測與 AMS](https://xyzkiwi.github.io/bambu-filament-guide/#tests) 分開記錄同條件試印、使用心得和廠商規格。
+- [原廠逐色報價](https://xyzkiwi.github.io/bambu-filament-guide/#factory) 按商品編號去重，含查價當時的庫存。舊跨通路表保留原日期。
+- [通路價格資料](filament-prices.json) 的價格為每卷原幣金額，組合包為整組價格。kg 為每卷淨重。報價以 checked 記錄查核日，沒有自動輪詢。出貨前仍須核實所選顏色、料盤與配送條件。
