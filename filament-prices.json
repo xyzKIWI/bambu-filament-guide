@@ -205,16 +205,24 @@
       "model": "PLA Basic",
       "type": "標準",
       "ams": "需試盤",
-      "reason": "有 AMS 2 Pro 使用者回報 eSUN 紙盤跳動，未指明配方。請先核對盤型與邊緣狀況。",
-      "level": "品牌紙盤心得",
-      "review": "查到品牌紙盤的個案，沒有同款 2 Pro 換色實測。不同配方的強度與橋接成績需分開看。",
+      "reason": "1 kg 紙盤標示外徑 200 mm、寬 63 mm，尺寸符合 AMS 2 Pro。另有 Ø203 mm 塑膠盤，超過官方上限。台灣通路未承諾出貨盤型，購買前核對。",
+      "level": "經銷尺寸＋官方紙盤說明",
+      "review": "尺寸依兩家經銷商資料交叉核對，查核日 2026-12-17。eSUN 官方指出紙盤退料阻力可能較高並提供轉接方案。符合尺寸仍需測試回捲，不建議直接視為已通過 AMS 2 Pro 實測。",
       "refs": [
         [
-          "2 Pro 紙盤案例",
-          "https://forum.bambulab.com/t/spool-rubbing-on-ams/147690"
+          "1 kg 紙盤及塑膠盤尺寸",
+          "https://acproducts.nl/en/products/esun-pla-basic-grey-1-75-mm-1kg"
         ],
         [
-          "商品規格",
+          "PLA Basic 200 × 63 mm",
+          "https://motivs.eu/en/3d-printer-filaments-materials/esun-pla-basic-3d-printer-filament-1-75-mm-1-kg-blue"
+        ],
+        [
+          "eSUN 官方紙盤方案",
+          "https://eu.esun3d.com/faqs/bambu-lab-solution"
+        ],
+        [
+          "台灣購買頁",
           "https://shop.qts.tw/products/esun-pla-basic-filament"
         ]
       ]
